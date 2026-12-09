@@ -5,7 +5,7 @@
     "description": "Fictional La Union wellness studio built as a WordPress block theme demo by Paolo Espero.",
     "author": "Paolo Espero"
   },
-  "landingPage": "/",
+  "landingPage": "/wp-admin/",
   "login": true,
   "preferredVersions": {
     "php": "8.3",
