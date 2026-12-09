@@ -461,13 +461,13 @@ main:has(.hilom-specimen) .hilom-page-head { min-height: 27rem; }
 
 /* Develop: prints start faint and darken once as they scroll in, like a print in the sun */
 .js-develop .is-style-print img,
-.js-develop .hilom-plant img {
+.js-develop .hilom-specimen img {
 	filter: brightness(1.55) saturate(0.25) contrast(0.7);
 	transition: filter 2.2s var(--hilom-ease);
 }
 .js-develop .is-style-print.is-developed img,
-.js-develop .hilom-plant.is-developed img { filter: none; }
+.js-develop .hilom-specimen.is-developed img { filter: none; }
 @media (prefers-reduced-motion: reduce) {
 	.js-develop .is-style-print img,
-	.js-develop .hilom-plant img { filter: none; transition: none; }
+	.js-develop .hilom-specimen img { filter: none; transition: none; }
 }

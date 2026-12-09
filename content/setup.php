@@ -174,5 +174,8 @@ $ss['additional_urls']       = implode( "\n", array( home_url( '/sitemap_index.x
 $ss['additional_files']      = get_stylesheet_directory() . '/assets/';
 update_option( 'simply-static', $ss );
 
+// Open on the site, not on the honeypot plugin's welcome screen.
+delete_transient( 'fs_plugin_contact-form-7-honeypot_activated' );
+
 flush_rewrite_rules();
 echo "Hilom setup done\n";

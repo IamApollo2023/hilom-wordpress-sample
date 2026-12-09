@@ -94,3 +94,31 @@ add_action(
 	},
 	9
 );
+
+/* Ship only what a page needs: no emoji script, and form files only on the booking page. */
+add_action(
+	'init',
+	static function () {
+		remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
+		remove_action( 'wp_print_styles', 'print_emoji_styles' );
+		remove_action( 'wp_enqueue_scripts', 'wp_enqueue_emoji_styles' );
+	}
+);
+add_action(
+	'wp_enqueue_scripts',
+	static function () {
+		if ( ! is_page( 'book' ) ) {
+			add_filter( 'wpcf7_load_js', '__return_false' );
+			add_filter( 'wpcf7_load_css', '__return_false' );
+		}
+	},
+	1
+);
+
+/* Browser-tab icon. */
+add_action(
+	'wp_head',
+	static function () {
+		printf( '<link rel="icon" href="%s" type="image/svg+xml">' . "\n", esc_url( get_stylesheet_directory_uri() . '/assets/img/icon.svg' ) );
+	}
+);

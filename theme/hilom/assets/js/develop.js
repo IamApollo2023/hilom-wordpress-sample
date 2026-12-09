@@ -9,7 +9,7 @@
 	if ( window.matchMedia( '(prefers-reduced-motion: reduce)' ).matches ) {
 		return;
 	}
-	var prints = document.querySelectorAll( '.is-style-print, .hilom-plant' );
+	var prints = document.querySelectorAll( '.is-style-print, .hilom-specimen' );
 	if ( ! prints.length ) {
 		return;
 	}

@@ -54,7 +54,7 @@ A WordPress site for a fictional holistic-health studio in San Juan, La Union, P
    | `/faqs` | `/faq/` |
    | `/blog`, `/blog/f/post-name` | `/journal/` |
 
-   On WordPress these go in the Redirection plugin (free) or `.htaccess`. This demo runs them live: try `/about-us` on the static copy.
+   On WordPress these go in the Redirection plugin (free) or `.htaccess`. This demo runs them live: try [`/about-us`](https://hilom-wordpress.vercel.app/about-us).
 5. **Switch the domain at a quiet hour.** Lower the DNS TTL the day before, then point the domain at the new host. The client keeps their domain and email.
 6. **Check after launch.** Submit the new sitemap in Search Console and watch for 404s for two weeks.
 

@@ -81,7 +81,7 @@ const REDIRECTS = [
 const vercel = {
   $schema: 'https://openapi.vercel.sh/vercel.json',
   trailingSlash: true,
-  redirects: REDIRECTS.map(([source, destination]) => ({ source, destination, permanent: true })),
+  redirects: REDIRECTS.map(([source, destination]) => ({ source: `${source}{/}?`, destination, statusCode: 301 })),
   headers: [
     {
       source: '/(.*)',

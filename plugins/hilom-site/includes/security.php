@@ -98,6 +98,9 @@ add_action(
 	static function () {
 		$key   = hilom_login_key();
 		$fails = (int) get_transient( $key );
+		if ( $fails >= HILOM_LOGIN_MAX_FAILS ) {
+			return; // Already locked: let the 15 minutes run out instead of restarting them.
+		}
 		set_transient( $key, $fails + 1, HILOM_LOGIN_WINDOW );
 	}
 );
